@@ -1,0 +1,133 @@
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --text: #e2e8f0;
+  --accent: #38bdf8;
+  --muted: #94a3b8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: radial-gradient(circle at top, #334155 0%, #0f172a 50%);
+  color: var(--text);
+}
+
+.container {
+  width: min(1120px, 96%);
+  margin: 0 auto;
+}
+
+.hero {
+  padding: 6rem 0 4rem;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(56,189,248,0.18), transparent);
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  margin: 0 0 1rem;
+}
+
+.hero p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 700px;
+  margin-inline: auto;
+}
+
+.section {
+  background: rgba(15,23,42,0.85);
+  border: 1px solid rgba(148,163,184,0.16);
+  border-radius: 24px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.section h2 {
+  margin-top: 0;
+  color: var(--accent);
+}
+
+.project-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.project-card {
+  padding: 1.5rem;
+  background: #111827;
+  border-radius: 20px;
+  border: 1px solid rgba(148,163,184,0.12);
+}
+
+.project-card h3 {
+  margin: 0 0 0.5rem;
+}
+
+.project-card p {
+  margin: 0 0 1rem;
+  color: var(--muted);
+}
+
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.tech-list li {
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(56,189,248,0.12);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.project-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.project-links a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.skill-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+}
+
+.skill-list li {
+  padding: 0.85rem 1rem;
+  background: rgba(148,163,184,0.08);
+  border-radius: 14px;
+}
+
+.footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  color: var(--muted);
+}
+
+.message {
+  color: var(--muted);
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding: 7rem 0 5rem;
+  }
+}
